@@ -15,11 +15,13 @@ $ git version
 git version 2.38.1
 ```
 
-### 2. Install Python
+### 2. Install Python <= 3.10
 
 macOS usually ships Python 2, and sometimes Python 3. It's important to note that Python 2 should be ignored and avoided.
 
 Given that you already used homebrew to install git, you can use it to install Python 3.10 as well. For that, run the command `brew install python@3.10`. For more details, follow this guide https://code2care.org/python/install-python-3-8-9-10-using-brew
+
+_Notice that [FoxDot doesn't work on Python 3.11](https://github.com/Qirky/FoxDot/issues/256)!_
 
 To make sure that it worked, open a terminal and type `python3 --version` and `python3 -m venv --help`. The output should be similar to this:
 
