@@ -74,7 +74,9 @@ $ sclang -v
 sclang 3.11.2 (Built from branch 'not_a_git_checkout' [na])
 ```
 
-To make sure that the sound is working, run the following commands:
+If the terminal errors with `command not found`, either 1) go to Applications and open the app from there, or 2) type `/Applications/SuperCollider.app/Contents/MacOS/sclang` in the terminal, which should open the app.
+
+To make sure that the sound is working, run the following commands (_beware: the following code plays a loud siren noise!_)
 
 ```
 s.boot;
@@ -88,7 +90,7 @@ You should hear a soundwave. If you don't, then FoxDot won't work, and you shoul
 Finally, it's time to install FoxDot for real. First, install FoxDot in SuperCollider running `Quarks.install("FoxDot")` inside the SuperCollider GUI or terminal. The output should be similar to this:
 
 ```
-$ sclang 
+$ sclang
 compiling class library...
 	Found 862 primitives.
 	Compiling directory '/usr/share/SuperCollider/SCClassLibrary'
@@ -133,3 +135,11 @@ $ source /Users/juanlu/foxdot_venv/bin/activate
 (foxdot_venv) $ pip install foxdot
 ...
 ```
+
+You can finally start FoxDot by doing:
+
+```
+(foxdot_venv) $ python -m FoxDot
+```
+
+Have fun!
