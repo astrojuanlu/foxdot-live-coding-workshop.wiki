@@ -126,7 +126,7 @@ $ source /Users/juanlu/foxdot_venv/bin/activate
 ...
 ```
 
-### 6. Launch the FoxDot server on SuperCollider
+### 6. Launch the FoxDot server on SuperCollider
 
 ```
 $ sclang
