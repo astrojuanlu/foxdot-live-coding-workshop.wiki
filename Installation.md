@@ -4,6 +4,9 @@ The official installation instructions for FoxDot are here https://foxdot.org/in
 
 Before proceeding, you need to install the pre-requirements.
 
+> [!WARNING]  
+> FoxDot is no longer maintained, but its most active fork, [Renardo](https://renardo.org/), is still evolving rapidly. If you have to use a more modern version of Python, proceed with Renardo. These installation instructions will be updated when Renardo is more stable.
+
 ### 1. Install git
 
 There are several methods available, listed here https://git-scm.com/download/mac as a general recommendation, Xcode is not needed and homebrew is more widely used than MacPorts, so the homebrew method should be preferred. The installation instructions for homebrew are here https://brew.sh/
@@ -28,39 +31,6 @@ To make sure that it worked, open a terminal and type `python3 --version` and `p
 ```
 $ python3 --version
 Python 3.10.6
-$ python3 -m venv --help
-usage: venv [-h] [--system-site-packages] [--symlinks | --copies] [--clear]
-            [--upgrade] [--without-pip] [--prompt PROMPT] [--upgrade-deps]
-            ENV_DIR [ENV_DIR ...]
-
-Creates virtual Python environments in one or more target directories.
-
-positional arguments:
-  ENV_DIR               A directory to create the environment in.
-
-options:
-  -h, --help            show this help message and exit
-  --system-site-packages
-                        Give the virtual environment access to the system
-                        site-packages dir.
-  --symlinks            Try to use symlinks rather than copies, when symlinks
-                        are not the default for the platform.
-  --copies              Try to use copies rather than symlinks, even when
-                        symlinks are the default for the platform.
-  --clear               Delete the contents of the environment directory if it
-                        already exists, before environment creation.
-  --upgrade             Upgrade the environment directory to use this version
-                        of Python, assuming Python has been upgraded in-place.
-  --without-pip         Skips installing or upgrading pip in the virtual
-                        environment (pip is bootstrapped by default)
-  --prompt PROMPT       Provides an alternative prompt prefix for this
-                        environment.
-  --upgrade-deps        Upgrade core dependencies: pip setuptools to the
-                        latest version in PyPI
-
-Once an environment has been created, you may wish to activate it, e.g. by
-sourcing an activate script in its bin directory.
-
 ```
 
 To test that the installation works, run this script:
@@ -155,6 +125,40 @@ $ source /Users/juanlu/foxdot_venv/bin/activate
 (foxdot_venv) $ pip install foxdot
 ...
 ```
+
+### 6. Launch the FoxDot server on SuperCollider
+
+```
+$ sclang
+...
+sc3> FoxDot.start
+Listening for messages from FoxDot
+-> FoxDot
+sc3> Booting server 'localhost' on address 127.0.0.1:57110.
+Number of Devices: 5
+   0 : "MacBook Pro Microphone"
+   1 : "MacBook Pro Speakers"
+   2 : "Microsoft Teams Audio"
+   3 : "WebexMediaAudioDevice"
+   4 : "ZoomAudioD"
+
+"MacBook Pro Microphone" Input Device
+   Streams: 1
+      0  channels 1
+
+"MacBook Pro Speakers" Output Device
+   Streams: 1
+      0  channels 2
+
+SC_AudioDriver: sample rate = 48000.000000, driver's block size = 512
+SuperCollider 3 server ready.
+Requested notification messages from server 'localhost'
+localhost: server process's maxLogins (1) matches with my options.
+localhost: keeping clientID (0) as confirmed by server process.
+Shared memory server interface initialized
+```
+
+### 7. Launch FoxDot editor
 
 You can finally start FoxDot by doing:
 
