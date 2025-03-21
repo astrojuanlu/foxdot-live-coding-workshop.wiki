@@ -63,6 +63,26 @@ sourcing an activate script in its bin directory.
 
 ```
 
+To test that the installation works, run this script:
+
+```python
+import faulthandler
+faulthandler.enable()
+
+import tkinter
+from tkinter.constants import *
+tk = tkinter.Tk()
+frame = tkinter.Frame(tk, relief=RIDGE, borderwidth=2)
+frame.pack(fill=BOTH,expand=1)
+label = tkinter.Label(frame, text="Hello, World")
+label.pack(fill=X, expand=1)
+button = tkinter.Button(frame,text="Exit",command=tk.destroy)
+button.pack(side=BOTTOM)
+tk.mainloop()
+```
+
+If it doesn't, you might need to recompile Python with Tk, or you might be affected by https://github.com/astral-sh/python-build-standalone/issues/146
+
 ### 3. Install SuperCollider
  
 SuperCollider is the software FoxDot uses to generate sound. The installation instructions are here https://supercollider.github.io/downloads#mac
