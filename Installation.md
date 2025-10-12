@@ -4,8 +4,8 @@ The official installation instructions for FoxDot are here https://foxdot.org/in
 
 Before proceeding, you need to install the pre-requirements.
 
-> [!WARNING]  
-> FoxDot is no longer maintained, but its most active fork, [Renardo](https://renardo.org/), is still evolving rapidly. If you have to use a more modern version of Python, proceed with Renardo. These installation instructions will be updated when Renardo is more stable.
+> [!INFO]  
+> There is a fork of FoxDot called [Renardo](https://renardo.org/). However, [it is not compatible with uv](https://github.com/e-lie/renardo/issues/49), and has ceased activity in the last few months.
 
 ### 1. Install git
 
@@ -18,13 +18,11 @@ $ git version
 git version 2.38.1
 ```
 
-### 2. Install Python <= 3.10
+### 2. Install Python
 
 macOS usually ships Python 2, and sometimes Python 3. It's important to note that Python 2 should be ignored and avoided.
 
 Given that you already used homebrew to install git, you can use it to install Python 3.10 as well. For that, run the command `brew install python@3.10`. For more details, follow this guide https://code2care.org/python/install-python-3-8-9-10-using-brew
-
-_Notice that [FoxDot doesn't work on Python 3.11](https://github.com/Qirky/FoxDot/issues/256)!_
 
 To make sure that it worked, open a terminal and type `python3 --version` and `python3 -m venv --help`. The output should be similar to this:
 
@@ -107,7 +105,7 @@ Class tree inited in 0.01 seconds
 
 *** Welcome to SuperCollider 3.11.2. *** For help type ctrl-c ctrl-h (Emacs) or :SChelp (vim) or ctrl-U (sced/gedit).
 Couldn't set realtime scheduling priority 1: Operation not permitted
-sc3> Quarks.install("FoxDot")
+sc3> Quarks.install("FoxDot");
 Installing FoxDot
 Installing BatLib
 BatLib installed
