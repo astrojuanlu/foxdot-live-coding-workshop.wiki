@@ -4,7 +4,7 @@ The official installation instructions for FoxDot are here https://foxdot.org/in
 
 Before proceeding, you need to install the pre-requirements.
 
-> [!INFO]  
+> [!NOTE]  
 > There is a fork of FoxDot called [Renardo](https://renardo.org/). However, [it is not compatible with uv](https://github.com/e-lie/renardo/issues/49), and has ceased activity in the last few months.
 
 ### 1. Install git
